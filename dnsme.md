@@ -9,6 +9,7 @@ Specifically, DNS operations are out of scope for the WG.
 
 The name-to-be-decided WG is expected to mainly publish Standards Track or Experimental
 specifications. The WG is responsible for the maintenance of BCP 42 on "Domain Name System (DNS) IANA Considerations".
+The WG may also produce Informational or BCP guidance and recommendations for defining DNS extensions.
 
 The name-to-be-decided WG will engage with relevant WGs and other
 appropriate organizations whenever collaboration is needed,
